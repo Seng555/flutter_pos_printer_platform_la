@@ -173,3 +173,14 @@ info.plist add:
 - https://github.com/andrey-ushakov/esc_pos_utils
 - https://github.com/bailabs/esc-pos-printer-flutter
 - https://github.com/feedmepos/flutter_printer/tree/master/packages/flutter_pos_printer
+
+## About this copy
+
+This repository is a Lao-adapted copy of
+[flutter_pos_printer_platform](https://pub.dev/packages/flutter_pos_printer_platform), kept
+alongside [esc_pos_utils_la](https://github.com/Seng555/esc_pos_utils_la) for receipts printed
+in Lao. The plugin handles discovery and transport (Bluetooth, BLE, USB, network) on Android,
+iOS and Windows; the command sequences come from the companion package.
+
+The package name and the platform channel names are unchanged from upstream on purpose, so an
+existing integration keeps working.
