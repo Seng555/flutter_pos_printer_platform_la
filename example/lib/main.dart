@@ -286,7 +286,7 @@ class _MyAppState extends State<MyApp> {
                     ),
                   ),
                   DropdownButtonFormField<PrinterType>(
-                    value: defaultPrinterType,
+                    initialValue: defaultPrinterType,
                     decoration: const InputDecoration(
                       prefixIcon: Icon(
                         Icons.print,
